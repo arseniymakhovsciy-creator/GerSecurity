@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Аналіз економічної безпеки Німеччини за 2014–2024 роки: макроекономіка, фінанси, енергетика, зовнішня торгівля, демографія та ризики.">
+  <title>Економічна безпека Німеччини | 2014–2024</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">DE</span>
+        <span><strong>Економічна безпека</strong><small>Аналітичний навчальний проєкт</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <a href="index.html">Про автора</a>
+        <a class="active" href="analysis.html">Аналіз Німеччини</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="analysis-hero">
+      <div class="container">
+        <p class="eyebrow">Федеративна Республіка Німеччина · 2014–2024</p>
+        <h1>Економічна безпека<br><em>Німеччини</em></h1>
+        <p class="hero-lead">Комплексна оцінка стійкості національної економіки, її ресурсного потенціалу, фінансового стану та вразливості до внутрішніх і зовнішніх загроз.</p>
+        <div class="analysis-tags"><span>Макроекономіка</span><span>Фінанси</span><span>Енергетика</span><span>Демографія</span><span>Зовнішня торгівля</span></div>
+      </div>
+    </section>
+
+    <section class="container stat-overview">
+      <div class="stat-card"><span class="stat-label">Реальний ВВП, 2024</span><strong>−0,2%</strong><small>скорочення порівняно з 2023 роком</small></div>
+      <div class="stat-card"><span class="stat-label">Інфляція, 2024</span><strong>2,2%</strong><small>національний індекс споживчих цін</small></div>
+      <div class="stat-card"><span class="stat-label">Державний борг, 2024</span><strong>62,2%</strong><small>від ВВП, ряд Bundesbank</small></div>
+      <div class="stat-card"><span class="stat-label">Енергозалежність, 2024</span><strong>66,8%</strong><small>частка чистого імпорту в енергопостачанні</small></div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">01 / Контекст дослідження</p>
+          <h2>Загальна характеристика країни</h2>
+        </div>
+        <div class="country-intro">
+          <div class="country-facts">
+            <div><span>Офіційна назва</span><strong>Федеративна Республіка Німеччина</strong></div>
+            <div><span>Столиця</span><strong>Берлін</strong></div>
+            <div><span>Форма державного устрою</span><strong>Федеративна республіка</strong></div>
+            <div><span>Валюта</span><strong>Євро (EUR)</strong></div>
+            <div><span>Членство</span><strong>ЄС, єврозона, G7, OECD</strong></div>
+          </div>
+          <div class="prose-card">
+            <p>Німеччина — одна з найбільших економік Європи та провідний учасник міжнародної торгівлі. Її економічна модель спирається на розвинену промисловість, експорт машин і обладнання, автомобілебудування, хімічне виробництво, висококваліфіковану робочу силу та інтеграцію до єдиного ринку Європейського Союзу.</p>
+            <p>У 2014–2019 роках економіка демонструвала стійке зростання. У 2020 році пандемія спричинила глибокий спад, після чого відбулося відновлення. У 2022 році енергетичний шок і прискорення інфляції посилили структурні проблеми, а у 2023–2024 роках економіка зіткнулася зі стагнацією та скороченням виробництва.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Динаміка показників</p>
+          <h2>Макроекономічна та фінансова стійкість</h2>
+          <p class="section-description">Річні зміни ВВП, споживчої інфляції та державного боргу дають змогу простежити вплив пандемії, енергетичного шоку й подальшого уповільнення економіки.</p>
+        </div>
+        <div class="charts-grid">
+          <article class="chart-card chart-wide">
+            <div class="chart-heading"><div><span class="number-label">Показник 01</span><h3>Зростання реального ВВП</h3></div><span class="unit-pill">% за рік</span></div>
+            <canvas id="gdpChart" aria-label="Графік зростання реального ВВП"></canvas>
+            <p class="chart-note">У 2020 році зафіксовано різкий спад через пандемію. Після відновлення 2021 року темпи зростання сповільнилися, а 2023–2024 роки стали періодом скорочення реального ВВП.</p>
+          </article>
+          <article class="chart-card">
+            <div class="chart-heading"><div><span class="number-label">Показник 02</span><h3>Інфляція</h3></div><span class="unit-pill">% за рік</span></div>
+            <canvas id="inflationChart" aria-label="Графік інфляції"></canvas>
+            <p class="chart-note">Інфляційний пік припав на 2022–2023 роки. У 2024 році темпи зростання споживчих цін помітно знизилися.</p>
+          </article>
+          <article class="chart-card">
+            <div class="chart-heading"><div><span class="number-label">Показник 03</span><h3>Державний борг</h3></div><span class="unit-pill">% ВВП</span></div>
+            <canvas id="debtChart" aria-label="Графік державного боргу"></canvas>
+            <p class="chart-note">Боргова частка зменшувалася до 2019 року, зросла під час пандемії та надалі поступово скорочувалася. У 2024 році вона залишалася трохи вищою за орієнтир Маастрихтського критерію — 60% ВВП.</p>
+          </article>
+        </div>
+
+        <div class="table-card">
+          <div class="table-title"><div><span class="number-label">Таблиця 01</span><h3>Ключові макроекономічні показники, 2014–2024</h3></div><span class="source-chip">Офіційні статистичні ряди</span></div>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Рік</th><th>Зростання ВВП, %</th><th>Інфляція, %</th><th>Державний борг, % ВВП</th></tr></thead>
+              <tbody>
+                <tr><td>2014</td><td>2,2</td><td>1,0</td><td>74,5</td></tr>
+                <tr><td>2015</td><td>1,7</td><td>0,5</td><td>71,2</td></tr>
+                <tr><td>2016</td><td>2,3</td><td>0,5</td><td>68,3</td></tr>
+                <tr><td>2017</td><td>2,7</td><td>1,5</td><td>64,0</td></tr>
+                <tr><td>2018</td><td>1,1</td><td>1,8</td><td>60,8</td></tr>
+                <tr><td>2019</td><td>1,0</td><td>1,4</td><td>58,7</td></tr>
+                <tr><td>2020</td><td>−4,1</td><td>0,5</td><td>68,0</td></tr>
+                <tr><td>2021</td><td>3,7</td><td>3,1</td><td>67,9</td></tr>
+                <tr><td>2022</td><td>1,4</td><td>6,9</td><td>64,4</td></tr>
+                <tr><td>2023</td><td>−0,3</td><td>5,9</td><td>62,3</td></tr>
+                <tr class="highlight-row"><td>2024</td><td>−0,2</td><td>2,2</td><td>62,2</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-footnote">Примітка: показники наведено за різними офіційними статистичними рядами. Для боргу використано історичний ряд Deutsche Bundesbank; для інфляції — національний індекс споживчих цін Німеччини. Через перегляди статистики значення можуть відрізнятися від попередніх публікацій.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 / Структурні складові</p>
+          <h2>Оцінка основних напрямів економічної безпеки</h2>
+        </div>
+        <div class="assessment-list">
+          <article class="assessment-item">
+            <div class="assessment-index">01</div><div class="assessment-content"><h3>Виробнича безпека</h3><p>Німеччина має диверсифіковану промисловість, розвинене машинобудування, автомобілебудування, хімічне виробництво та високотехнологічні галузі. Серед ризиків — високі енергетичні витрати, конкуренція на світових ринках, нестача кадрів і залежність від імпортної сировини.</p></div><span class="status status-good">Висока, з ризиками</span>
+          </article>
+          <article class="assessment-item">
+            <div class="assessment-index">02</div><div class="assessment-content"><h3>Демографічна безпека</h3><p>Висока тривалість життя та розвинена система охорони здоров’я поєднуються зі старінням населення. Зростає навантаження на пенсійну систему й медицину, а дефіцит робочої сили стає довгостроковим обмеженням економічного розвитку.</p></div><span class="status status-risk">Структурний ризик</span>
+          </article>
+          <article class="assessment-item">
+            <div class="assessment-index">03</div><div class="assessment-content"><h3>Енергетична безпека</h3><p>Після 2022 року країна прискорила диверсифікацію постачань газу та розвиток відновлюваної енергетики. Водночас у 2024 році імпорт покривав близько 66,8% валового доступного енергопостачання, що свідчить про збереження значної зовнішньої залежності.</p></div><span class="status status-risk">Вразлива</span>
+          </article>
+          <article class="assessment-item">
+            <div class="assessment-index">04</div><div class="assessment-content"><h3>Зовнішньоекономічна безпека</h3><p>Потужний експортний сектор і широка географія торговельних партнерів підтримують економічні позиції країни. Водночас залежність від зовнішнього попиту робить промисловість чутливою до світових криз, торговельних бар’єрів і перебоїв у ланцюгах постачання.</p></div><span class="status status-good">Висока, відкрита економіка</span>
+          </article>
+          <article class="assessment-item">
+            <div class="assessment-index">05</div><div class="assessment-content"><h3>Інвестиційно-інноваційна безпека</h3><p>Сильна наукова база, університети, дослідницькі установи та корпоративні інвестиції є конкурентними перевагами. Потребують прискорення цифровізація, оновлення інфраструктури та перетворення наукових розробок на комерційні продукти.</p></div><span class="status status-good">Сильна сторона</span>
+          </article>
+          <article class="assessment-item">
+            <div class="assessment-index">06</div><div class="assessment-content"><h3>Продовольча безпека</h3><p>Високопродуктивне сільське господарство, переробна промисловість і доступ до спільного ринку ЄС забезпечують стійкість продовольчої системи. Ризики пов’язані з кліматичними змінами, погодними умовами, вартістю ресурсів і глобальними цінами.</p></div><span class="status status-good">Висока</span>
+          </article>
+          <article class="assessment-item">
+            <div class="assessment-index">07</div><div class="assessment-content"><h3>Соціальна безпека</h3><p>Розвинена система соціального страхування, охорони здоров’я та освіти підтримує добробут населення. Серед викликів — доступність житла, нерівність доходів, інтеграція мігрантів і фінансування соціальних систем на тлі старіння населення.</p></div><span class="status status-good">Відносно висока</span>
+          </article>
+          <article class="assessment-item">
+            <div class="assessment-index">08</div><div class="assessment-content"><h3>Фінансова безпека</h3><p>Стабільні державні інституції, доступ до ринків капіталу та використання євро є важливими перевагами. Водночас бюджетна політика має поєднувати боргову дисципліну з інвестиціями в інфраструктуру, енергетичний перехід, оборону та соціальну сферу.</p></div><span class="status status-good">Висока, з бюджетними викликами</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 / Енергетична трансформація</p>
+          <h2>Зміна енергетичної моделі</h2>
+          <p class="section-description">Дані Eurostat демонструють одночасне зростання ролі відновлюваної енергетики та збереження високої залежності від імпорту енергії.</p>
+        </div>
+        <div class="energy-grid">
+          <div class="energy-stat">
+            <span class="stat-label">Відновлювана енергія у кінцевому споживанні</span>
+            <div class="energy-values"><div><small>2014</small><strong>9%</strong></div><span>→</span><div><small>2024</small><strong>22%</strong></div></div>
+            <div class="progress-track"><span style="width:22%"></span></div>
+            <p>Частка відновлюваних джерел зросла приблизно на 13 відсоткових пунктів.</p>
+          </div>
+          <div class="energy-stat">
+            <span class="stat-label">Енергетична залежність від імпорту</span>
+            <div class="energy-values"><div><small>2014</small><strong>61,8%</strong></div><span>→</span><div><small>2024</small><strong>66,8%</strong></div></div>
+            <div class="progress-track"><span style="width:66.8%"></span></div>
+            <p>Попри диверсифікацію постачань, частка чистого імпорту в енергопостачанні залишилася високою.</p>
+          </div>
+        </div>
+        <p class="table-footnote">Показники Eurostat мають визначені методики: частка відновлюваної енергії у валовому кінцевому споживанні та енергетична залежність (чистий імпорт / валове доступне енергопостачання). Округлення виконано для наочності.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">05 / Порогові орієнтири</p>
+          <h2>Порівняння з міжнародними критеріями</h2>
+        </div>
+        <div class="threshold-grid">
+          <article class="threshold-card"><span class="threshold-number">60%</span><h3>Державний борг / ВВП</h3><p>Маастрихтський орієнтир ЄС. Показник Німеччини у 2024 році — близько 62,2% ВВП, тобто трохи вище референтного значення.</p><span class="threshold-tag">Незначне перевищення</span></article>
+          <article class="threshold-card"><span class="threshold-number">3%</span><h3>Дефіцит бюджету / ВВП</h3><p>Маастрихтський орієнтир ЄС. За оцінкою МВФ, дефіцит сектору загального державного управління у 2024 році становив близько 1,7% ВВП.</p><span class="threshold-tag tag-positive">У межах орієнтира</span></article>
+          <article class="threshold-card"><span class="threshold-number">2%</span><h3>Інфляційна ціль ЄЦБ</h3><p>Симетрична середньострокова ціль Європейського центрального банку. Національна інфляція Німеччини у 2024 році — 2,2%; методика відрізняється від гармонізованого HICP.</p><span class="threshold-tag tag-positive">Близько до цілі</span></article>
+        </div>
+        <p class="method-note"><strong>Методологічне застереження.</strong> Порогові значення не є універсальними межами економічної безпеки. Маастрихтські критерії та інфляційна ціль ЄЦБ використовуються як зовнішні орієнтири, а не як самостійний індекс безпеки. Для показників, де немає загальноприйнятого нормативу, оцінювання здійснюється за динамікою та структурними ризиками.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">06 / Ризики та стійкість</p>
+          <h2>Основні загрози економічній безпеці</h2>
+        </div>
+        <div class="threat-grid">
+          <article><span>01</span><h3>Демографічне старіння</h3><p>Зростання навантаження на пенсійну систему та дефіцит працівників.</p></article>
+          <article><span>02</span><h3>Енергетична залежність</h3><p>Чутливість до цінових коливань і зовнішніх постачань енергоносіїв.</p></article>
+          <article><span>03</span><h3>Промислова стагнація</h3><p>Високі витрати, слабкий попит і конкуренція на світових ринках.</p></article>
+          <article><span>04</span><h3>Зовнішні шоки</h3><p>Вразливість експорту та виробничих ланцюгів до геополітичних криз.</p></article>
+          <article><span>05</span><h3>Інфраструктурний розрив</h3><p>Потреба в модернізації транспортної, енергетичної та цифрової інфраструктури.</p></article>
+          <article><span>06</span><h3>Бюджетний тиск</h3><p>Зростання потреб у фінансуванні соціальної сфери, оборони та інвестицій.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">07 / Підсумкова оцінка</p>
+          <h2>Висновки та перспективи</h2>
+        </div>
+        <div class="conclusion-card">
+          <div class="conclusion-mark">DE</div>
+          <div>
+            <p>У 2014–2024 роках Німеччина зберегла значний економічний потенціал завдяки диверсифікованій промисловості, конкурентоспроможному експорту, розвиненій науковій базі, стабільним фінансовим інституціям і членству в ЄС та єврозоні. Водночас пандемія COVID-19, енергетичний шок 2022 року та слабка економічна динаміка 2023–2024 років виявили залежність країни від зовнішніх постачань і глобальної кон’юнктури.</p>
+            <p>Найбільш стійкими складовими залишаються виробнича, інвестиційно-інноваційна, продовольча та фінансова сфери. Найсерйозніші довгострокові виклики пов’язані зі старінням населення, дефіцитом робочої сили, енергетичною залежністю, промисловою конкурентоспроможністю та потребою модернізації інфраструктури.</p>
+            <p class="conclusion-final">Загалом економічну безпеку Німеччини можна оцінити як високу за інституційною та ресурсною спроможністю, але з помітними структурними вразливостями, що потребують довгострокової політики адаптації та оновлення.</p>
+          </div>
+        </div>
+        <div class="recommendations">
+          <h3>Пріоритети зміцнення економічної безпеки</h3>
+          <ul>
+            <li>прискорення цифровізації, автоматизації та впровадження інновацій;</li>
+            <li>диверсифікація енергопостачання й розвиток відновлюваних джерел енергії;</li>
+            <li>підвищення продуктивності праці та залучення кваліфікованих кадрів;</li>
+            <li>оновлення транспортної, енергетичної та цифрової інфраструктури;</li>
+            <li>зміцнення міжнародних ланцюгів постачання та підтримка стратегічних виробництв;</li>
+            <li>адаптація пенсійної й соціальної систем до демографічних змін.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">08 / Джерельна база</p>
+          <h2>Використані джерела</h2>
+          <p class="section-description">Перевагу надано офіційним статистичним установам і міжнародним організаціям. Посилання відкривають першоджерела.</p>
+        </div>
+        <ol class="source-list">
+          <li><a href="https://www.destatis.de/EN/Press/2025/01/PE25_019_811.html" target="_blank" rel="noopener">Destatis. Gross domestic product down 0.2% in 2024.</a><span>Річна динаміка реального ВВП, 2015–2024.</span></li>
+          <li><a href="https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001" target="_blank" rel="noopener">Destatis. Consumer price index: Germany, annual series (61111-0001).</a><span>Національний індекс споживчих цін і річна зміна, 2014–2024.</span></li>
+          <li><a href="https://www.bundesbank.de/en/press/press-releases/deutsche-staatsschulden-954840" target="_blank" rel="noopener">Deutsche Bundesbank. German general government debt in 2024.</a><span>Державний борг за Маастрихтським визначенням.</span></li>
+          <li><a href="https://www.bundesbank.de/resource/blob/991620/de577e40ef9042c741ee3734fb902eb3/472B63F073F071307366337C94F8C870/2026-03-17-11-04-56-lange-zeitreihen-data.pdf" target="_blank" rel="noopener">Deutsche Bundesbank. Long time series, public finances.</a><span>Історичний ряд боргу сектору загального державного управління.</span></li>
+          <li><a href="https://www.imf.org/en/news/articles/2024/07/18/pr-24280-germany-imf-executive-board-concludes-2024-article-iv-consultation-with-germany" target="_blank" rel="noopener">IMF. 2024 Article IV Consultation with Germany.</a><span>Макроекономічні, фінансові та зовнішньоекономічні показники.</span></li>
+          <li><a href="https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ind_id" target="_blank" rel="noopener">Eurostat. Energy imports dependency (nrg_ind_id).</a><span>Енергетична залежність від імпорту.</span></li>
+          <li><a href="https://ec.europa.eu/eurostat/documents/15216629/23964567/KS-01-26-035-EN-N.pdf" target="_blank" rel="noopener">Eurostat. Key figures on Europe, 2026 edition.</a><span>Частка відновлюваної енергії у 2014 та 2024 роках.</span></li>
+          <li><a href="https://data.worldbank.org/country/germany" target="_blank" rel="noopener">World Bank. World Development Indicators: Germany.</a><span>Макроекономіка, демографія, торгівля та соціальні показники.</span></li>
+          <li><a href="https://www.oecd.org/en/publications/oecd-economic-surveys-germany-2025_39d62aed-en.html" target="_blank" rel="noopener">OECD. Economic Surveys: Germany 2025.</a><span>Структурні виклики, продуктивність і довгострокова конкурентоспроможність.</span></li>
+          <li><a href="https://www.fao.org/faostat/en/#data/QCL" target="_blank" rel="noopener">FAO. FAOSTAT: Crops and livestock products.</a><span>Показники аграрного виробництва.</span></li>
+          <li><a href="https://www.destatis.de/EN/Themes/Society-Environment/Population/Population-Projection/_node.html" target="_blank" rel="noopener">Destatis. Population projections.</a><span>Демографічні тенденції та старіння населення.</span></li>
+        </ol>
+        <p class="source-disclaimer">Статистичні показники можуть переглядатися установами після первинної публікації. У разі розбіжностей пріоритет має остання доступна версія відповідного офіційного ряду. Оцінки тіньової економіки є модельними оцінками, а не прямим статистичним обліком.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Маховський Арсеній Сергійович</span>
+      <span>Економічна безпека Німеччини · 2014–2024</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/charts.js"></script>
+</body>
+</html>
